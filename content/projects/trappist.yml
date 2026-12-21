@@ -1,0 +1,11 @@
+tag: PLPGSQL
+label: TRAPPIST
+title: Trappist
+description: trappist — open source project.
+specs:
+  - PLPGSQL
+url: https://github.com/fabkho/trappist
+featured: false
+hidden: false
+stars: 0
+updatedAt: 2026-12-20T22:37:31Z
